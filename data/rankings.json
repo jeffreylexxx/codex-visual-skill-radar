@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:52:39.614459Z",
-  "ranking_date": "2026-11-29",
+  "updated_at": "2026-11-30T09:58:50.541328Z",
+  "ranking_date": "2026-11-30",
   "source_status": "github-api",
   "api_errors": [],
   "rate_limit_remaining": 4977,
@@ -77,8 +77,8 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.65,
       "metrics": {
-        "stars": 15987,
-        "forks": 1797,
+        "stars": 16041,
+        "forks": 1805,
         "open_issues": 23,
         "pushed_at": "2026-11-19T12:10:48Z",
         "license": "MIT",
@@ -107,7 +107,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "brandkit",
@@ -166,9 +166,9 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.55,
       "metrics": {
-        "stars": 122772,
-        "forks": 8283,
-        "open_issues": 33,
+        "stars": 123314,
+        "forks": 8323,
+        "open_issues": 38,
         "pushed_at": "2026-11-26T23:58:12Z",
         "license": "MIT",
         "archived": false
@@ -196,7 +196,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "codex-ppt",
@@ -262,8 +262,8 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 8255,
-        "forks": 394,
+        "stars": 8280,
+        "forks": 396,
         "open_issues": 3,
         "pushed_at": "2026-11-16T08:23:13Z",
         "license": "MIT",
@@ -275,7 +275,7 @@
         "evidence_quality": 94,
         "docs_examples": 98
       },
-      "score": 93.6,
+      "score": 93.5,
       "confidence": 93,
       "score_breakdown": {
         "design_fit": 87,
@@ -292,7 +292,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "codex-imagegen",
@@ -353,10 +353,10 @@
       "metric_scope": "host-product",
       "scope_factor": 0.18,
       "metrics": {
-        "stars": 136728,
-        "forks": 21670,
-        "open_issues": 28861,
-        "pushed_at": "2026-11-29T03:42:52Z",
+        "stars": 136849,
+        "forks": 21683,
+        "open_issues": 28966,
+        "pushed_at": "2026-11-30T09:41:32Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -383,7 +383,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "gc-minimal-zine-poster",
@@ -437,7 +437,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 7564,
+        "stars": 7569,
         "forks": 335,
         "open_issues": 0,
         "pushed_at": "2026-08-13T15:12:25Z",
@@ -467,7 +467,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "html-anything-magazine-poster",
@@ -521,10 +521,10 @@
       "metric_scope": "multi-skill-app",
       "scope_factor": 0.45,
       "metrics": {
-        "stars": 17350,
-        "forks": 1734,
-        "open_issues": 140,
-        "pushed_at": "2026-11-29T00:41:53Z",
+        "stars": 17721,
+        "forks": 1777,
+        "open_issues": 147,
+        "pushed_at": "2026-11-30T09:37:23Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -551,7 +551,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "wuyoscar-gpt-image2",
@@ -599,7 +599,7 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.85,
       "metrics": {
-        "stars": 6215,
+        "stars": 6230,
         "forks": 496,
         "open_issues": 5,
         "pushed_at": "2026-11-08T22:34:08Z",
@@ -629,7 +629,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "fantasy-qiqiguaiguai",
@@ -677,7 +677,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 130,
+        "stars": 131,
         "forks": 12,
         "open_issues": 0,
         "pushed_at": "2026-09-05T21:33:18Z",
@@ -690,7 +690,7 @@
         "evidence_quality": 45,
         "docs_examples": 84
       },
-      "score": 80.3,
+      "score": 80.2,
       "confidence": 50,
       "score_breakdown": {
         "design_fit": 92,
@@ -707,7 +707,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "nexu-io-openmotion",
@@ -753,10 +753,10 @@
       "first_seen": "2026-11-17",
       "auto_discovered": true,
       "metrics": {
-        "stars": 17350,
-        "forks": 1734,
-        "open_issues": 140,
-        "pushed_at": "2026-11-29T00:41:53Z",
+        "stars": 17721,
+        "forks": 1777,
+        "open_issues": 147,
+        "pushed_at": "2026-11-30T09:37:23Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -782,7 +782,7 @@
       "new_entry": false,
       "new_top10": false,
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "wangnov-gpt-image-2",
@@ -829,10 +829,10 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.75,
       "metrics": {
-        "stars": 149,
+        "stars": 150,
         "forks": 15,
-        "open_issues": 4,
-        "pushed_at": "2026-11-23T01:36:25Z",
+        "open_issues": 6,
+        "pushed_at": "2026-11-30T01:26:34Z",
         "license": "MIT",
         "archived": false
       },
@@ -859,7 +859,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-11-29"
+      "last_top10_at": "2026-11-30"
     },
     {
       "id": "ink-wash-poster",
@@ -984,8 +984,8 @@
       "scope_factor": 1.0,
       "metrics": {
         "stars": 61,
-        "forks": 2,
-        "open_issues": 0,
+        "forks": 3,
+        "open_issues": 2,
         "pushed_at": "2026-08-04T02:06:40Z",
         "license": "MIT",
         "archived": false
@@ -996,7 +996,7 @@
         "evidence_quality": 34,
         "docs_examples": 80
       },
-      "score": 76.3,
+      "score": 76.4,
       "confidence": 42,
       "score_breakdown": {
         "design_fit": 91,
@@ -1004,7 +1004,7 @@
         "public_feedback": 35,
         "maintenance": 67,
         "docs_examples": 80,
-        "adoption_proxy": 36
+        "adoption_proxy": 37
       },
       "rank": 12,
       "previous_rank": 12,
@@ -1060,7 +1060,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 464,
+        "stars": 465,
         "forks": 61,
         "open_issues": 2,
         "pushed_at": "2026-09-17T09:05:23Z",
@@ -1073,7 +1073,7 @@
         "evidence_quality": 48,
         "docs_examples": 82
       },
-      "score": 75.6,
+      "score": 75.5,
       "confidence": 52,
       "score_breakdown": {
         "design_fit": 78,
@@ -1227,13 +1227,13 @@
         "evidence_quality": 62,
         "docs_examples": 76
       },
-      "score": 71.8,
+      "score": 71.7,
       "confidence": 60,
       "score_breakdown": {
         "design_fit": 72,
         "codex_fit": 86,
         "public_feedback": 49,
-        "maintenance": 76,
+        "maintenance": 75,
         "docs_examples": 76,
         "adoption_proxy": 32
       },
@@ -1290,7 +1290,7 @@
       "first_seen": "2026-08-10",
       "auto_discovered": true,
       "metrics": {
-        "stars": 11199,
+        "stars": 11211,
         "forks": 1217,
         "open_issues": 11,
         "pushed_at": "2026-07-29T04:44:56Z",
@@ -1443,7 +1443,7 @@
       "metric_scope": "framework-plugin",
       "scope_factor": 0.35,
       "metrics": {
-        "stars": 2024,
+        "stars": 2025,
         "forks": 288,
         "open_issues": 56,
         "pushed_at": "2026-09-24T03:27:36Z",
