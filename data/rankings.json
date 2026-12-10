@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:56:40.287512Z",
-  "ranking_date": "2026-12-09",
+  "updated_at": "2026-12-10T15:27:36.435744Z",
+  "ranking_date": "2026-12-10",
   "source_status": "github-api",
   "api_errors": [],
   "rate_limit_remaining": 4977,
@@ -22,6 +22,93 @@
     "auto_discovered": 2
   },
   "items": [
+    {
+      "id": "garden-gpt-image-2",
+      "name": "GPT Image 2 - Garden Skills",
+      "repo": "ConardLi/garden-skills",
+      "skill_path": "skills/gpt-image-2/SKILL.md",
+      "download_url": "https://github.com/ConardLi/garden-skills/tree/main/skills/gpt-image-2",
+      "focus": "Broad visual prompt engineering",
+      "style": [
+        "poster",
+        "UI",
+        "product visual",
+        "infographic",
+        "technical figure",
+        "comic"
+      ],
+      "designer": "Multidisciplinary visual and product designers",
+      "summary": "A large structured prompt system spanning posters, brand boards, product imagery, academic figures, diagrams, comics, and storyboards.",
+      "scenarios": [
+        "Campaign posters",
+        "Infographics",
+        "Product advertising",
+        "Technical diagrams",
+        "Social assets"
+      ],
+      "tips": [
+        "Choose the template family before styling",
+        "List exact copy as verbatim text",
+        "Repeat edit invariants on every iteration"
+      ],
+      "cases": [
+        {
+          "label": "View examples and documentation",
+          "url": "https://github.com/ConardLi/garden-skills#gpt-image-2"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "registry",
+          "label": "Public evidence",
+          "summary": "skills.sh reports thousands of installs for this sub-skill; external coverage praises the breadth but recommends reviewing permissions and data flows.",
+          "url": "https://www.skills.sh/conardli/garden-skills",
+          "strength": 4
+        },
+        {
+          "type": "review",
+          "label": "Public evidence",
+          "summary": "Supplementary source; open the original link to review its full context.",
+          "url": "https://dev.co/ai/rag/garden-skills",
+          "strength": 3
+        }
+      ],
+      "compatibility": "Repository explicitly reports Codex testing",
+      "metric_scope": "multi-skill",
+      "scope_factor": 0.65,
+      "metrics": {
+        "stars": 16533,
+        "forks": 1844,
+        "open_issues": 25,
+        "pushed_at": "2026-12-09T15:10:57Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "manual": {
+        "design_fit": 94,
+        "codex_fit": 96,
+        "evidence_quality": 84,
+        "docs_examples": 95
+      },
+      "score": 94.7,
+      "confidence": 82,
+      "score_breakdown": {
+        "design_fit": 94,
+        "codex_fit": 96,
+        "public_feedback": 90,
+        "maintenance": 100,
+        "docs_examples": 95,
+        "adoption_proxy": 97
+      },
+      "rank": 1,
+      "previous_rank": 2,
+      "rank_delta": 1,
+      "new_entry": false,
+      "new_top10": false,
+      "first_seen": "2026-08-10",
+      "ever_top10": true,
+      "last_top10_at": "2026-12-10"
+    },
     {
       "id": "brandkit",
       "name": "Brandkit",
@@ -79,8 +166,8 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.55,
       "metrics": {
-        "stars": 127436,
-        "forks": 8656,
+        "stars": 127875,
+        "forks": 8683,
         "open_issues": 35,
         "pushed_at": "2026-12-04T13:41:16Z",
         "license": "MIT",
@@ -102,101 +189,14 @@
         "docs_examples": 92,
         "adoption_proxy": 100
       },
-      "rank": 1,
-      "previous_rank": 1,
-      "rank_delta": 0,
-      "new_entry": false,
-      "new_top10": false,
-      "first_seen": "2026-08-10",
-      "ever_top10": true,
-      "last_top10_at": "2026-12-09"
-    },
-    {
-      "id": "garden-gpt-image-2",
-      "name": "GPT Image 2 - Garden Skills",
-      "repo": "ConardLi/garden-skills",
-      "skill_path": "skills/gpt-image-2/SKILL.md",
-      "download_url": "https://github.com/ConardLi/garden-skills/tree/main/skills/gpt-image-2",
-      "focus": "Broad visual prompt engineering",
-      "style": [
-        "poster",
-        "UI",
-        "product visual",
-        "infographic",
-        "technical figure",
-        "comic"
-      ],
-      "designer": "Multidisciplinary visual and product designers",
-      "summary": "A large structured prompt system spanning posters, brand boards, product imagery, academic figures, diagrams, comics, and storyboards.",
-      "scenarios": [
-        "Campaign posters",
-        "Infographics",
-        "Product advertising",
-        "Technical diagrams",
-        "Social assets"
-      ],
-      "tips": [
-        "Choose the template family before styling",
-        "List exact copy as verbatim text",
-        "Repeat edit invariants on every iteration"
-      ],
-      "cases": [
-        {
-          "label": "View examples and documentation",
-          "url": "https://github.com/ConardLi/garden-skills#gpt-image-2"
-        }
-      ],
-      "feedback": [
-        {
-          "type": "registry",
-          "label": "Public evidence",
-          "summary": "skills.sh reports thousands of installs for this sub-skill; external coverage praises the breadth but recommends reviewing permissions and data flows.",
-          "url": "https://www.skills.sh/conardli/garden-skills",
-          "strength": 4
-        },
-        {
-          "type": "review",
-          "label": "Public evidence",
-          "summary": "Supplementary source; open the original link to review its full context.",
-          "url": "https://dev.co/ai/rag/garden-skills",
-          "strength": 3
-        }
-      ],
-      "compatibility": "Repository explicitly reports Codex testing",
-      "metric_scope": "multi-skill",
-      "scope_factor": 0.65,
-      "metrics": {
-        "stars": 16468,
-        "forks": 1841,
-        "open_issues": 25,
-        "pushed_at": "2026-11-19T12:10:48Z",
-        "license": "MIT",
-        "archived": false
-      },
-      "manual": {
-        "design_fit": 94,
-        "codex_fit": 96,
-        "evidence_quality": 84,
-        "docs_examples": 95
-      },
-      "score": 93.8,
-      "confidence": 82,
-      "score_breakdown": {
-        "design_fit": 94,
-        "codex_fit": 96,
-        "public_feedback": 90,
-        "maintenance": 94,
-        "docs_examples": 95,
-        "adoption_proxy": 97
-      },
       "rank": 2,
-      "previous_rank": 2,
-      "rank_delta": 0,
+      "previous_rank": 1,
+      "rank_delta": -1,
       "new_entry": false,
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "codex-imagegen",
@@ -257,10 +257,10 @@
       "metric_scope": "host-product",
       "scope_factor": 0.18,
       "metrics": {
-        "stars": 137740,
-        "forks": 21802,
-        "open_issues": 29949,
-        "pushed_at": "2026-12-09T12:56:36Z",
+        "stars": 137859,
+        "forks": 21830,
+        "open_issues": 30087,
+        "pushed_at": "2026-12-10T15:27:08Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -287,7 +287,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "codex-ppt",
@@ -353,8 +353,8 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 8466,
-        "forks": 403,
+        "stars": 8484,
+        "forks": 407,
         "open_issues": 4,
         "pushed_at": "2026-11-16T08:23:13Z",
         "license": "MIT",
@@ -383,7 +383,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "gc-minimal-zine-poster",
@@ -437,7 +437,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 7600,
+        "stars": 7604,
         "forks": 339,
         "open_issues": 0,
         "pushed_at": "2026-08-13T15:12:25Z",
@@ -456,7 +456,7 @@
         "design_fit": 98,
         "codex_fit": 98,
         "public_feedback": 83,
-        "maintenance": 67,
+        "maintenance": 66,
         "docs_examples": 94,
         "adoption_proxy": 90
       },
@@ -467,7 +467,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "html-anything-magazine-poster",
@@ -521,10 +521,10 @@
       "metric_scope": "multi-skill-app",
       "scope_factor": 0.45,
       "metrics": {
-        "stars": 19336,
-        "forks": 1922,
-        "open_issues": 151,
-        "pushed_at": "2026-12-09T12:35:58Z",
+        "stars": 19500,
+        "forks": 1946,
+        "open_issues": 155,
+        "pushed_at": "2026-12-10T14:31:49Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -539,10 +539,10 @@
       "score_breakdown": {
         "design_fit": 93,
         "codex_fit": 76,
-        "public_feedback": 86,
+        "public_feedback": 87,
         "maintenance": 100,
         "docs_examples": 97,
-        "adoption_proxy": 94
+        "adoption_proxy": 95
       },
       "rank": 6,
       "previous_rank": 6,
@@ -551,7 +551,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "wuyoscar-gpt-image2",
@@ -599,8 +599,8 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.85,
       "metrics": {
-        "stars": 6320,
-        "forks": 502,
+        "stars": 6327,
+        "forks": 503,
         "open_issues": 5,
         "pushed_at": "2026-11-08T22:34:08Z",
         "license": "MIT",
@@ -612,7 +612,7 @@
         "evidence_quality": 65,
         "docs_examples": 94
       },
-      "score": 86.4,
+      "score": 86.3,
       "confidence": 65,
       "score_breakdown": {
         "design_fit": 88,
@@ -629,7 +629,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "fantasy-qiqiguaiguai",
@@ -677,7 +677,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 132,
+        "stars": 133,
         "forks": 12,
         "open_issues": 0,
         "pushed_at": "2026-09-05T21:33:18Z",
@@ -707,7 +707,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "nexu-io-openmotion",
@@ -753,10 +753,10 @@
       "first_seen": "2026-11-17",
       "auto_discovered": true,
       "metrics": {
-        "stars": 19336,
-        "forks": 1922,
-        "open_issues": 151,
-        "pushed_at": "2026-12-09T12:35:58Z",
+        "stars": 19500,
+        "forks": 1946,
+        "open_issues": 155,
+        "pushed_at": "2026-12-10T14:31:49Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -782,7 +782,7 @@
       "new_entry": false,
       "new_top10": false,
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "wangnov-gpt-image-2",
@@ -859,7 +859,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-09"
+      "last_top10_at": "2026-12-10"
     },
     {
       "id": "ink-wash-poster",
@@ -1233,7 +1233,7 @@
         "design_fit": 72,
         "codex_fit": 86,
         "public_feedback": 49,
-        "maintenance": 73,
+        "maintenance": 72,
         "docs_examples": 76,
         "adoption_proxy": 32
       },
@@ -1290,8 +1290,8 @@
       "first_seen": "2026-08-10",
       "auto_discovered": true,
       "metrics": {
-        "stars": 11717,
-        "forks": 1250,
+        "stars": 11760,
+        "forks": 1252,
         "open_issues": 11,
         "pushed_at": "2026-07-29T04:44:56Z",
         "license": "MIT",
@@ -1303,7 +1303,7 @@
         "evidence_quality": 30,
         "docs_examples": 55
       },
-      "score": 70.6,
+      "score": 70.5,
       "confidence": 34,
       "score_breakdown": {
         "design_fit": 82,
@@ -1311,7 +1311,7 @@
         "public_feedback": 59,
         "maintenance": 64,
         "docs_examples": 55,
-        "adoption_proxy": 95
+        "adoption_proxy": 96
       },
       "rank": 16,
       "previous_rank": 16,
@@ -1445,7 +1445,7 @@
       "metrics": {
         "stars": 2034,
         "forks": 287,
-        "open_issues": 58,
+        "open_issues": 59,
         "pushed_at": "2026-09-24T03:27:36Z",
         "license": "AGPL-3.0",
         "archived": false
@@ -1456,7 +1456,7 @@
         "evidence_quality": 66,
         "docs_examples": 78
       },
-      "score": 66.2,
+      "score": 66.1,
       "confidence": 62,
       "score_breakdown": {
         "design_fit": 72,
