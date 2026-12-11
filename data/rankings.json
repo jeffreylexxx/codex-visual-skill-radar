@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T15:27:36.435744Z",
-  "ranking_date": "2026-12-10",
+  "updated_at": "2026-12-11T16:33:24.806894Z",
+  "ranking_date": "2026-12-11",
   "source_status": "github-api",
   "api_errors": [],
-  "rate_limit_remaining": 4977,
+  "rate_limit_remaining": 4996,
   "methodology": {
     "weights": {
       "design_fit": 0.3,
@@ -77,9 +77,9 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.65,
       "metrics": {
-        "stars": 16533,
-        "forks": 1844,
-        "open_issues": 25,
+        "stars": 16581,
+        "forks": 1850,
+        "open_issues": 26,
         "pushed_at": "2026-12-09T15:10:57Z",
         "license": "MIT",
         "archived": false
@@ -101,13 +101,13 @@
         "adoption_proxy": 97
       },
       "rank": 1,
-      "previous_rank": 2,
-      "rank_delta": 1,
+      "previous_rank": 1,
+      "rank_delta": 0,
       "new_entry": false,
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "brandkit",
@@ -166,10 +166,10 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.55,
       "metrics": {
-        "stars": 127875,
-        "forks": 8683,
-        "open_issues": 35,
-        "pushed_at": "2026-12-04T13:41:16Z",
+        "stars": 128246,
+        "forks": 8715,
+        "open_issues": 37,
+        "pushed_at": "2026-12-11T15:48:29Z",
         "license": "MIT",
         "archived": false
       },
@@ -190,13 +190,13 @@
         "adoption_proxy": 100
       },
       "rank": 2,
-      "previous_rank": 1,
-      "rank_delta": -1,
+      "previous_rank": 2,
+      "rank_delta": 0,
       "new_entry": false,
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "codex-imagegen",
@@ -257,10 +257,10 @@
       "metric_scope": "host-product",
       "scope_factor": 0.18,
       "metrics": {
-        "stars": 137859,
-        "forks": 21830,
-        "open_issues": 30087,
-        "pushed_at": "2026-12-10T15:27:08Z",
+        "stars": 137962,
+        "forks": 21843,
+        "open_issues": 30344,
+        "pushed_at": "2026-12-11T16:07:06Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -287,7 +287,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "codex-ppt",
@@ -353,8 +353,8 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 8484,
-        "forks": 407,
+        "stars": 8500,
+        "forks": 410,
         "open_issues": 4,
         "pushed_at": "2026-11-16T08:23:13Z",
         "license": "MIT",
@@ -366,13 +366,13 @@
         "evidence_quality": 94,
         "docs_examples": 98
       },
-      "score": 92.9,
+      "score": 92.8,
       "confidence": 93,
       "score_breakdown": {
         "design_fit": 87,
         "codex_fit": 98,
         "public_feedback": 93,
-        "maintenance": 93,
+        "maintenance": 92,
         "docs_examples": 98,
         "adoption_proxy": 92
       },
@@ -383,7 +383,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "gc-minimal-zine-poster",
@@ -437,7 +437,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 7604,
+        "stars": 7608,
         "forks": 339,
         "open_issues": 0,
         "pushed_at": "2026-08-13T15:12:25Z",
@@ -450,7 +450,7 @@
         "evidence_quality": 78,
         "docs_examples": 94
       },
-      "score": 90.0,
+      "score": 89.9,
       "confidence": 78,
       "score_breakdown": {
         "design_fit": 98,
@@ -467,7 +467,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "html-anything-magazine-poster",
@@ -521,10 +521,10 @@
       "metric_scope": "multi-skill-app",
       "scope_factor": 0.45,
       "metrics": {
-        "stars": 19500,
-        "forks": 1946,
-        "open_issues": 155,
-        "pushed_at": "2026-12-10T14:31:49Z",
+        "stars": 19622,
+        "forks": 1966,
+        "open_issues": 158,
+        "pushed_at": "2026-12-11T10:04:22Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -551,7 +551,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "wuyoscar-gpt-image2",
@@ -599,7 +599,7 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.85,
       "metrics": {
-        "stars": 6327,
+        "stars": 6333,
         "forks": 503,
         "open_issues": 5,
         "pushed_at": "2026-11-08T22:34:08Z",
@@ -618,7 +618,7 @@
         "design_fit": 88,
         "codex_fit": 88,
         "public_feedback": 75,
-        "maintenance": 90,
+        "maintenance": 89,
         "docs_examples": 94,
         "adoption_proxy": 88
       },
@@ -629,7 +629,82 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
+    },
+    {
+      "id": "nexu-io-openmotion",
+      "name": "Openmotion",
+      "repo": "nexu-io/openmotion",
+      "skill_path": "SKILL.md / skills directory",
+      "download_url": "https://github.com/nexu-io/openmotion",
+      "focus": "自动发现：品牌视觉",
+      "style": [
+        "品牌",
+        "视觉识别",
+        "商业设计"
+      ],
+      "designer": "需要先人工复核的新技能探索者",
+      "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
+      "scenarios": [
+        "新技能试用",
+        "视觉方向探索"
+      ],
+      "tips": [
+        "安装前阅读完整 SKILL.md",
+        "先用低风险样例验证输出",
+        "检查许可证与外部 API 依赖"
+      ],
+      "cases": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/nexu-io/openmotion"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "discovery",
+          "label": "自动发现，待复核",
+          "summary": "项目由每日检索找到；Stars/Forks 仅作采用度代理，尚无独立用户反馈结论。",
+          "url": "https://github.com/nexu-io/openmotion",
+          "strength": 1
+        }
+      ],
+      "compatibility": "发现到 SKILL.md 结构；Codex 桌面端兼容性待人工验证",
+      "metric_scope": "auto-discovered",
+      "scope_factor": 0.8,
+      "first_seen": "2026-11-17",
+      "auto_discovered": true,
+      "metrics": {
+        "stars": 19622,
+        "forks": 1966,
+        "open_issues": 158,
+        "pushed_at": "2026-12-11T10:04:22Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "manual": {
+        "design_fit": 82,
+        "codex_fit": 90,
+        "evidence_quality": 30,
+        "docs_examples": 55
+      },
+      "score": 79.9,
+      "confidence": 34,
+      "score_breakdown": {
+        "design_fit": 82,
+        "codex_fit": 90,
+        "public_feedback": 62,
+        "maintenance": 100,
+        "docs_examples": 55,
+        "adoption_proxy": 100
+      },
+      "rank": 8,
+      "previous_rank": 9,
+      "rank_delta": 1,
+      "new_entry": false,
+      "new_top10": false,
+      "ever_top10": true,
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "fantasy-qiqiguaiguai",
@@ -690,7 +765,7 @@
         "evidence_quality": 45,
         "docs_examples": 84
       },
-      "score": 79.9,
+      "score": 79.8,
       "confidence": 50,
       "score_breakdown": {
         "design_fit": 92,
@@ -700,89 +775,14 @@
         "docs_examples": 84,
         "adoption_proxy": 47
       },
-      "rank": 8,
+      "rank": 9,
       "previous_rank": 8,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "new_entry": false,
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
-    },
-    {
-      "id": "nexu-io-openmotion",
-      "name": "Openmotion",
-      "repo": "nexu-io/openmotion",
-      "skill_path": "SKILL.md / skills directory",
-      "download_url": "https://github.com/nexu-io/openmotion",
-      "focus": "自动发现：品牌视觉",
-      "style": [
-        "品牌",
-        "视觉识别",
-        "商业设计"
-      ],
-      "designer": "需要先人工复核的新技能探索者",
-      "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-      "scenarios": [
-        "新技能试用",
-        "视觉方向探索"
-      ],
-      "tips": [
-        "安装前阅读完整 SKILL.md",
-        "先用低风险样例验证输出",
-        "检查许可证与外部 API 依赖"
-      ],
-      "cases": [
-        {
-          "label": "GitHub 仓库",
-          "url": "https://github.com/nexu-io/openmotion"
-        }
-      ],
-      "feedback": [
-        {
-          "type": "discovery",
-          "label": "自动发现，待复核",
-          "summary": "项目由每日检索找到；Stars/Forks 仅作采用度代理，尚无独立用户反馈结论。",
-          "url": "https://github.com/nexu-io/openmotion",
-          "strength": 1
-        }
-      ],
-      "compatibility": "发现到 SKILL.md 结构；Codex 桌面端兼容性待人工验证",
-      "metric_scope": "auto-discovered",
-      "scope_factor": 0.8,
-      "first_seen": "2026-11-17",
-      "auto_discovered": true,
-      "metrics": {
-        "stars": 19500,
-        "forks": 1946,
-        "open_issues": 155,
-        "pushed_at": "2026-12-10T14:31:49Z",
-        "license": "Apache-2.0",
-        "archived": false
-      },
-      "manual": {
-        "design_fit": 82,
-        "codex_fit": 90,
-        "evidence_quality": 30,
-        "docs_examples": 55
-      },
-      "score": 79.9,
-      "confidence": 34,
-      "score_breakdown": {
-        "design_fit": 82,
-        "codex_fit": 90,
-        "public_feedback": 62,
-        "maintenance": 100,
-        "docs_examples": 55,
-        "adoption_proxy": 100
-      },
-      "rank": 9,
-      "previous_rank": 9,
-      "rank_delta": 0,
-      "new_entry": false,
-      "new_top10": false,
-      "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "wangnov-gpt-image-2",
@@ -859,7 +859,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-10"
+      "last_top10_at": "2026-12-11"
     },
     {
       "id": "ink-wash-poster",
@@ -1073,7 +1073,7 @@
         "evidence_quality": 48,
         "docs_examples": 82
       },
-      "score": 75.1,
+      "score": 75.0,
       "confidence": 52,
       "score_breakdown": {
         "design_fit": 78,
@@ -1227,7 +1227,7 @@
         "evidence_quality": 62,
         "docs_examples": 76
       },
-      "score": 71.3,
+      "score": 71.2,
       "confidence": 60,
       "score_breakdown": {
         "design_fit": 72,
@@ -1290,8 +1290,8 @@
       "first_seen": "2026-08-10",
       "auto_discovered": true,
       "metrics": {
-        "stars": 11760,
-        "forks": 1252,
+        "stars": 11796,
+        "forks": 1253,
         "open_issues": 11,
         "pushed_at": "2026-07-29T04:44:56Z",
         "license": "MIT",
@@ -1308,8 +1308,8 @@
       "score_breakdown": {
         "design_fit": 82,
         "codex_fit": 76,
-        "public_feedback": 59,
-        "maintenance": 64,
+        "public_feedback": 60,
+        "maintenance": 63,
         "docs_examples": 55,
         "adoption_proxy": 96
       },
