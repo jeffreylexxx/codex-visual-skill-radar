@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:31:51.004448Z",
-  "ranking_date": "2026-12-13",
+  "updated_at": "2026-12-14T15:50:21.433021Z",
+  "ranking_date": "2026-12-14",
   "source_status": "github-api",
   "api_errors": [],
   "rate_limit_remaining": 4996,
@@ -77,10 +77,10 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.65,
       "metrics": {
-        "stars": 16660,
-        "forks": 1858,
+        "stars": 16734,
+        "forks": 1861,
         "open_issues": 26,
-        "pushed_at": "2026-12-09T15:10:57Z",
+        "pushed_at": "2026-12-13T17:20:38Z",
         "license": "MIT",
         "archived": false
       },
@@ -107,7 +107,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "brandkit",
@@ -166,10 +166,10 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.55,
       "metrics": {
-        "stars": 128881,
-        "forks": 8742,
+        "stars": 129205,
+        "forks": 8772,
         "open_issues": 39,
-        "pushed_at": "2026-12-13T14:26:21Z",
+        "pushed_at": "2026-12-14T15:32:10Z",
         "license": "MIT",
         "archived": false
       },
@@ -196,7 +196,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "codex-imagegen",
@@ -257,10 +257,10 @@
       "metric_scope": "host-product",
       "scope_factor": 0.18,
       "metrics": {
-        "stars": 138198,
-        "forks": 21870,
-        "open_issues": 30645,
-        "pushed_at": "2026-12-13T12:58:40Z",
+        "stars": 138454,
+        "forks": 21918,
+        "open_issues": 30838,
+        "pushed_at": "2026-12-14T15:17:30Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -287,7 +287,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "codex-ppt",
@@ -353,9 +353,9 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 8522,
-        "forks": 414,
-        "open_issues": 4,
+        "stars": 8537,
+        "forks": 417,
+        "open_issues": 5,
         "pushed_at": "2026-11-16T08:23:13Z",
         "license": "MIT",
         "archived": false
@@ -366,7 +366,7 @@
         "evidence_quality": 94,
         "docs_examples": 98
       },
-      "score": 92.7,
+      "score": 92.6,
       "confidence": 93,
       "score_breakdown": {
         "design_fit": 87,
@@ -383,7 +383,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "gc-minimal-zine-poster",
@@ -437,8 +437,8 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 7610,
-        "forks": 339,
+        "stars": 7612,
+        "forks": 340,
         "open_issues": 0,
         "pushed_at": "2026-08-13T15:12:25Z",
         "license": "MIT",
@@ -467,7 +467,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "html-anything-magazine-poster",
@@ -521,10 +521,10 @@
       "metric_scope": "multi-skill-app",
       "scope_factor": 0.45,
       "metrics": {
-        "stars": 19788,
-        "forks": 1985,
-        "open_issues": 163,
-        "pushed_at": "2026-12-13T12:48:52Z",
+        "stars": 19885,
+        "forks": 1995,
+        "open_issues": 172,
+        "pushed_at": "2026-12-14T12:56:14Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -551,7 +551,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "wuyoscar-gpt-image2",
@@ -599,10 +599,10 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.85,
       "metrics": {
-        "stars": 6339,
-        "forks": 503,
-        "open_issues": 5,
-        "pushed_at": "2026-12-13T14:24:26Z",
+        "stars": 6347,
+        "forks": 504,
+        "open_issues": 4,
+        "pushed_at": "2026-12-14T02:13:27Z",
         "license": "MIT",
         "archived": false
       },
@@ -629,7 +629,7 @@
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "nexu-io-openmotion",
@@ -675,10 +675,10 @@
       "first_seen": "2026-11-17",
       "auto_discovered": true,
       "metrics": {
-        "stars": 19788,
-        "forks": 1985,
-        "open_issues": 163,
-        "pushed_at": "2026-12-13T12:48:52Z",
+        "stars": 19885,
+        "forks": 1995,
+        "open_issues": 172,
+        "pushed_at": "2026-12-14T12:56:14Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -704,7 +704,84 @@
       "new_entry": false,
       "new_top10": false,
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
+    },
+    {
+      "id": "wangnov-gpt-image-2",
+      "name": "GPT Image 2 Skill CLI",
+      "repo": "Wangnov/gpt-image-2-skill",
+      "skill_path": "skills/gpt-image-2-skill/SKILL.md",
+      "download_url": "https://github.com/Wangnov/gpt-image-2-skill",
+      "focus": "Scriptable high-resolution image production",
+      "style": [
+        "general",
+        "batch",
+        "transparent background",
+        "API pipeline"
+      ],
+      "designer": "Technical design teams needing automation or multiple providers",
+      "summary": "Provides CLI, desktop, Docker, and skill surfaces. Strong on parameters, storage, automation, and provider routing rather than a unique art direction.",
+      "scenarios": [
+        "Poster variants",
+        "Automated asset production",
+        "Transparent brand assets",
+        "Remote image service"
+      ],
+      "tips": [
+        "Pair it with an art-direction skill",
+        "Pin provider and dimensions in configuration",
+        "Save prompt and output metadata for every batch"
+      ],
+      "cases": [
+        {
+          "label": "View examples and documentation",
+          "url": "https://github.com/Wangnov/gpt-image-2-skill"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "engineering",
+          "label": "Public evidence",
+          "summary": "The engineering surface is unusually complete, while independent visual-quality feedback and curated poster examples are limited.",
+          "url": "https://github.com/Wangnov/gpt-image-2-skill",
+          "strength": 3
+        }
+      ],
+      "compatibility": "Supports Codex auth.json and an installable skill",
+      "metric_scope": "single-suite",
+      "scope_factor": 0.75,
+      "metrics": {
+        "stars": 152,
+        "forks": 15,
+        "open_issues": 5,
+        "pushed_at": "2026-12-14T01:34:50Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "manual": {
+        "design_fit": 74,
+        "codex_fit": 92,
+        "evidence_quality": 58,
+        "docs_examples": 90
+      },
+      "score": 79.7,
+      "confidence": 60,
+      "score_breakdown": {
+        "design_fit": 74,
+        "codex_fit": 92,
+        "public_feedback": 53,
+        "maintenance": 100,
+        "docs_examples": 90,
+        "adoption_proxy": 46
+      },
+      "rank": 9,
+      "previous_rank": 10,
+      "rank_delta": 1,
+      "new_entry": false,
+      "new_top10": false,
+      "first_seen": "2026-08-10",
+      "ever_top10": true,
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "fantasy-qiqiguaiguai",
@@ -765,7 +842,7 @@
         "evidence_quality": 45,
         "docs_examples": 84
       },
-      "score": 79.8,
+      "score": 79.7,
       "confidence": 50,
       "score_breakdown": {
         "design_fit": 92,
@@ -775,91 +852,14 @@
         "docs_examples": 84,
         "adoption_proxy": 47
       },
-      "rank": 9,
-      "previous_rank": 9,
-      "rank_delta": 0,
-      "new_entry": false,
-      "new_top10": false,
-      "first_seen": "2026-08-10",
-      "ever_top10": true,
-      "last_top10_at": "2026-12-13"
-    },
-    {
-      "id": "wangnov-gpt-image-2",
-      "name": "GPT Image 2 Skill CLI",
-      "repo": "Wangnov/gpt-image-2-skill",
-      "skill_path": "skills/gpt-image-2-skill/SKILL.md",
-      "download_url": "https://github.com/Wangnov/gpt-image-2-skill",
-      "focus": "Scriptable high-resolution image production",
-      "style": [
-        "general",
-        "batch",
-        "transparent background",
-        "API pipeline"
-      ],
-      "designer": "Technical design teams needing automation or multiple providers",
-      "summary": "Provides CLI, desktop, Docker, and skill surfaces. Strong on parameters, storage, automation, and provider routing rather than a unique art direction.",
-      "scenarios": [
-        "Poster variants",
-        "Automated asset production",
-        "Transparent brand assets",
-        "Remote image service"
-      ],
-      "tips": [
-        "Pair it with an art-direction skill",
-        "Pin provider and dimensions in configuration",
-        "Save prompt and output metadata for every batch"
-      ],
-      "cases": [
-        {
-          "label": "View examples and documentation",
-          "url": "https://github.com/Wangnov/gpt-image-2-skill"
-        }
-      ],
-      "feedback": [
-        {
-          "type": "engineering",
-          "label": "Public evidence",
-          "summary": "The engineering surface is unusually complete, while independent visual-quality feedback and curated poster examples are limited.",
-          "url": "https://github.com/Wangnov/gpt-image-2-skill",
-          "strength": 3
-        }
-      ],
-      "compatibility": "Supports Codex auth.json and an installable skill",
-      "metric_scope": "single-suite",
-      "scope_factor": 0.75,
-      "metrics": {
-        "stars": 152,
-        "forks": 15,
-        "open_issues": 0,
-        "pushed_at": "2026-12-12T11:04:51Z",
-        "license": "MIT",
-        "archived": false
-      },
-      "manual": {
-        "design_fit": 74,
-        "codex_fit": 92,
-        "evidence_quality": 58,
-        "docs_examples": 90
-      },
-      "score": 79.7,
-      "confidence": 60,
-      "score_breakdown": {
-        "design_fit": 74,
-        "codex_fit": 92,
-        "public_feedback": 53,
-        "maintenance": 100,
-        "docs_examples": 90,
-        "adoption_proxy": 46
-      },
       "rank": 10,
-      "previous_rank": 10,
-      "rank_delta": 0,
+      "previous_rank": 9,
+      "rank_delta": -1,
       "new_entry": false,
       "new_top10": false,
       "first_seen": "2026-08-10",
       "ever_top10": true,
-      "last_top10_at": "2026-12-13"
+      "last_top10_at": "2026-12-14"
     },
     {
       "id": "ink-wash-poster",
@@ -1060,7 +1060,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 472,
+        "stars": 473,
         "forks": 65,
         "open_issues": 4,
         "pushed_at": "2026-09-17T09:05:23Z",
@@ -1073,7 +1073,7 @@
         "evidence_quality": 48,
         "docs_examples": 82
       },
-      "score": 75.0,
+      "score": 74.9,
       "confidence": 52,
       "score_breakdown": {
         "design_fit": 78,
@@ -1156,7 +1156,7 @@
         "design_fit": 90,
         "codex_fit": 94,
         "public_feedback": 40,
-        "maintenance": 52,
+        "maintenance": 51,
         "docs_examples": 82,
         "adoption_proxy": 36
       },
@@ -1233,7 +1233,7 @@
         "design_fit": 72,
         "codex_fit": 86,
         "public_feedback": 49,
-        "maintenance": 72,
+        "maintenance": 71,
         "docs_examples": 76,
         "adoption_proxy": 32
       },
@@ -1290,8 +1290,8 @@
       "first_seen": "2026-08-10",
       "auto_discovered": true,
       "metrics": {
-        "stars": 11826,
-        "forks": 1255,
+        "stars": 11845,
+        "forks": 1258,
         "open_issues": 11,
         "pushed_at": "2026-07-29T04:44:56Z",
         "license": "MIT",
@@ -1303,7 +1303,7 @@
         "evidence_quality": 30,
         "docs_examples": 55
       },
-      "score": 70.5,
+      "score": 70.4,
       "confidence": 34,
       "score_breakdown": {
         "design_fit": 82,
@@ -1366,7 +1366,7 @@
       "metric_scope": "single-project",
       "scope_factor": 0.8,
       "metrics": {
-        "stars": 312,
+        "stars": 314,
         "forks": 15,
         "open_issues": 0,
         "pushed_at": "2026-05-25T05:27:52Z",
@@ -1385,7 +1385,7 @@
         "design_fit": 76,
         "codex_fit": 82,
         "public_feedback": 49,
-        "maintenance": 53,
+        "maintenance": 52,
         "docs_examples": 84,
         "adoption_proxy": 52
       },
@@ -1443,9 +1443,9 @@
       "metric_scope": "framework-plugin",
       "scope_factor": 0.35,
       "metrics": {
-        "stars": 2034,
+        "stars": 2036,
         "forks": 287,
-        "open_issues": 59,
+        "open_issues": 60,
         "pushed_at": "2026-09-24T03:27:36Z",
         "license": "AGPL-3.0",
         "archived": false
@@ -1456,7 +1456,7 @@
         "evidence_quality": 66,
         "docs_examples": 78
       },
-      "score": 66.0,
+      "score": 65.9,
       "confidence": 62,
       "score_breakdown": {
         "design_fit": 72,
