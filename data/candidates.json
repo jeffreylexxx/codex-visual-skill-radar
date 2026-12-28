@@ -63,8 +63,8 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 7544,
-        "forks": 337,
+        "stars": 7643,
+        "forks": 340,
         "open_issues": 0,
         "pushed_at": "2026-08-13T15:12:25Z",
         "license": "MIT",
@@ -134,10 +134,10 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.55,
       "metrics": {
-        "stars": 117205,
-        "forks": 7841,
-        "open_issues": 10,
-        "pushed_at": "2026-11-08T21:51:50Z",
+        "stars": 134366,
+        "forks": 9139,
+        "open_issues": 71,
+        "pushed_at": "2026-12-28T07:33:57Z",
         "license": "MIT",
         "archived": false
       },
@@ -203,10 +203,10 @@
       "metric_scope": "multi-skill",
       "scope_factor": 0.65,
       "metrics": {
-        "stars": 15334,
-        "forks": 1741,
-        "open_issues": 21,
-        "pushed_at": "2026-11-14T15:18:55Z",
+        "stars": 17216,
+        "forks": 1894,
+        "open_issues": 31,
+        "pushed_at": "2026-12-13T17:20:38Z",
         "license": "MIT",
         "archived": false
       },
@@ -276,10 +276,10 @@
       "metric_scope": "host-product",
       "scope_factor": 0.18,
       "metrics": {
-        "stars": 135602,
-        "forks": 21501,
-        "open_issues": 27633,
-        "pushed_at": "2026-11-17T08:09:26Z",
+        "stars": 140357,
+        "forks": 22217,
+        "open_issues": 31352,
+        "pushed_at": "2026-12-28T07:06:52Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -354,9 +354,9 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 7967,
-        "forks": 378,
-        "open_issues": 4,
+        "stars": 8722,
+        "forks": 426,
+        "open_issues": 6,
         "pushed_at": "2026-11-16T08:23:13Z",
         "license": "MIT",
         "archived": false
@@ -420,10 +420,10 @@
       "metric_scope": "multi-skill-app",
       "scope_factor": 0.45,
       "metrics": {
-        "stars": 10106,
-        "forks": 982,
-        "open_issues": 48,
-        "pushed_at": "2026-11-17T09:14:50Z",
+        "stars": 21213,
+        "forks": 2144,
+        "open_issues": 181,
+        "pushed_at": "2026-12-28T00:38:01Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -480,10 +480,10 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.85,
       "metrics": {
-        "stars": 6120,
-        "forks": 493,
-        "open_issues": 4,
-        "pushed_at": "2026-11-08T22:34:08Z",
+        "stars": 6423,
+        "forks": 505,
+        "open_issues": 3,
+        "pushed_at": "2026-12-27T23:26:10Z",
         "license": "MIT",
         "archived": false
       },
@@ -540,7 +540,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 128,
+        "stars": 133,
         "forks": 12,
         "open_issues": 0,
         "pushed_at": "2026-09-05T21:33:18Z",
@@ -599,7 +599,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 56,
+        "stars": 58,
         "forks": 2,
         "open_issues": 0,
         "pushed_at": "2026-05-16T09:04:27Z",
@@ -658,7 +658,7 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 67,
+        "stars": 72,
         "forks": 6,
         "open_issues": 0,
         "pushed_at": "2026-07-30T07:46:17Z",
@@ -776,10 +776,10 @@
       "metric_scope": "single-suite",
       "scope_factor": 0.75,
       "metrics": {
-        "stars": 148,
-        "forks": 15,
-        "open_issues": 0,
-        "pushed_at": "2026-11-15T10:11:04Z",
+        "stars": 155,
+        "forks": 16,
+        "open_issues": 5,
+        "pushed_at": "2026-12-28T01:25:51Z",
         "license": "MIT",
         "archived": false
       },
@@ -894,9 +894,9 @@
       "metric_scope": "single-skill",
       "scope_factor": 1.0,
       "metrics": {
-        "stars": 451,
-        "forks": 60,
-        "open_issues": 1,
+        "stars": 481,
+        "forks": 63,
+        "open_issues": 2,
         "pushed_at": "2026-09-17T09:05:23Z",
         "license": "MIT",
         "archived": false
@@ -953,7 +953,7 @@
       "metric_scope": "single-project",
       "scope_factor": 0.8,
       "metrics": {
-        "stars": 310,
+        "stars": 319,
         "forks": 14,
         "open_issues": 0,
         "pushed_at": "2026-05-25T05:27:52Z",
@@ -1012,9 +1012,9 @@
       "metric_scope": "framework-plugin",
       "scope_factor": 0.35,
       "metrics": {
-        "stars": 2016,
-        "forks": 291,
-        "open_issues": 54,
+        "stars": 2042,
+        "forks": 287,
+        "open_issues": 62,
         "pushed_at": "2026-09-24T03:27:36Z",
         "license": "AGPL-3.0",
         "archived": false
@@ -1070,9 +1070,9 @@
       "first_seen": "2026-08-10",
       "auto_discovered": true,
       "metrics": {
-        "stars": 11034,
-        "forks": 1203,
-        "open_issues": 11,
+        "stars": 12038,
+        "forks": 1268,
+        "open_issues": 12,
         "pushed_at": "2026-07-29T04:44:56Z",
         "license": "MIT",
         "archived": false
@@ -1128,15 +1128,73 @@
       "first_seen": "2026-11-17",
       "auto_discovered": true,
       "metrics": {
-        "stars": 10106,
-        "forks": 982,
-        "open_issues": 48,
-        "pushed_at": "2026-11-17T09:14:50Z",
-        "license": "Apache-2.0"
+        "stars": 21213,
+        "forks": 2144,
+        "open_issues": 181,
+        "pushed_at": "2026-12-28T00:38:01Z",
+        "license": "Apache-2.0",
+        "archived": false
       },
       "manual": {
         "design_fit": 82,
         "codex_fit": 90,
+        "evidence_quality": 30,
+        "docs_examples": 55
+      }
+    },
+    {
+      "id": "scenario-labs-skills",
+      "name": "Skills",
+      "repo": "scenario-labs/skills",
+      "skill_path": "SKILL.md / skills directory",
+      "download_url": "https://github.com/scenario-labs/skills",
+      "focus": "自动发现：品牌视觉",
+      "style": [
+        "品牌",
+        "视觉识别",
+        "商业设计"
+      ],
+      "designer": "需要先人工复核的新技能探索者",
+      "summary": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "scenarios": [
+        "新技能试用",
+        "视觉方向探索"
+      ],
+      "tips": [
+        "安装前阅读完整 SKILL.md",
+        "先用低风险样例验证输出",
+        "检查许可证与外部 API 依赖"
+      ],
+      "cases": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/scenario-labs/skills"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "discovery",
+          "label": "自动发现，待复核",
+          "summary": "项目由每日检索找到；Stars/Forks 仅作采用度代理，尚无独立用户反馈结论。",
+          "url": "https://github.com/scenario-labs/skills",
+          "strength": 1
+        }
+      ],
+      "compatibility": "发现到 SKILL.md 结构；Codex 桌面端兼容性待人工验证",
+      "metric_scope": "auto-discovered",
+      "scope_factor": 0.8,
+      "first_seen": "2026-12-28",
+      "auto_discovered": true,
+      "metrics": {
+        "stars": 6152,
+        "forks": 562,
+        "open_issues": 50,
+        "pushed_at": "2026-12-28T05:01:55Z",
+        "license": "MIT"
+      },
+      "manual": {
+        "design_fit": 82,
+        "codex_fit": 76,
         "evidence_quality": 30,
         "docs_examples": 55
       }
