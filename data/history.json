@@ -7784,6 +7784,65 @@
         "engineering-figure-agent": 69.2,
         "openakita-poster-maker": 65.4
       }
+    },
+    {
+      "date": "2026-12-29",
+      "updated_at": "2026-12-29T08:27:21.103088Z",
+      "source_status": "github-api",
+      "top10": [
+        "brandkit",
+        "garden-gpt-image-2",
+        "codex-imagegen",
+        "codex-ppt",
+        "gc-minimal-zine-poster",
+        "html-anything-magazine-poster",
+        "wuyoscar-gpt-image2",
+        "nexu-io-openmotion",
+        "wangnov-gpt-image-2",
+        "fantasy-qiqiguaiguai"
+      ],
+      "ranks": {
+        "brandkit": 1,
+        "garden-gpt-image-2": 2,
+        "codex-imagegen": 3,
+        "codex-ppt": 4,
+        "gc-minimal-zine-poster": 5,
+        "html-anything-magazine-poster": 6,
+        "wuyoscar-gpt-image2": 7,
+        "nexu-io-openmotion": 8,
+        "wangnov-gpt-image-2": 9,
+        "fantasy-qiqiguaiguai": 10,
+        "ink-wash-poster": 11,
+        "photo-riso-poster": 12,
+        "scenario-labs-skills": 13,
+        "gpt-image2-ecommerce": 14,
+        "cvpr-poster": 15,
+        "dshark3y-gpt-image-2": 16,
+        "oso95-scroll-world": 17,
+        "engineering-figure-agent": 18,
+        "openakita-poster-maker": 19
+      },
+      "scores": {
+        "brandkit": 94.2,
+        "garden-gpt-image-2": 94.2,
+        "codex-imagegen": 93.4,
+        "codex-ppt": 91.9,
+        "gc-minimal-zine-poster": 89.5,
+        "html-anything-magazine-poster": 89.0,
+        "wuyoscar-gpt-image2": 87.9,
+        "nexu-io-openmotion": 79.9,
+        "wangnov-gpt-image-2": 79.7,
+        "fantasy-qiqiguaiguai": 79.3,
+        "ink-wash-poster": 77.1,
+        "photo-riso-poster": 75.5,
+        "scenario-labs-skills": 75.3,
+        "gpt-image2-ecommerce": 74.5,
+        "cvpr-poster": 74.1,
+        "dshark3y-gpt-image-2": 70.7,
+        "oso95-scroll-world": 70.0,
+        "engineering-figure-agent": 69.2,
+        "openakita-poster-maker": 65.4
+      }
     }
   ]
 }
